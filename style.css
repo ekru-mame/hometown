@@ -1239,7 +1239,7 @@ section {
     --map-panel-bg: rgba(255, 255, 255, .82);
 }
 
-html[data-theme="dark"] {
+html:has(#theme-toggle:checked) {
     --ink: #eef3f1;
     --muted: #b6c6c2;
     --paper: #0f1615;
@@ -1858,7 +1858,7 @@ a {
     background-position: 0 0, 19px 19px, 0 0, 0 0;
 }
 
-html[data-theme="dark"] .plan-map-section {
+html:has(#theme-toggle:checked) .plan-map-section {
     background-color: #111c1a;
     background-image:
         radial-gradient(rgba(127, 212, 201, .20) 1.6px, transparent 1.6px),
@@ -2090,4 +2090,43 @@ html[data-theme="dark"] .plan-map-section {
 
 .gallery-page .page-banner {
     background-image: linear-gradient(90deg, rgba(9, 39, 39, .72), rgba(9, 39, 39, .35)), url('images/lake-ziway.jpg');
+}
+
+/* CSS-only theme control; keeps the existing toggle appearance. */
+.theme-toggle-input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+.theme-toggle-input:focus-visible + .theme-toggle {
+    outline: 3px solid var(--coral);
+    outline-offset: 4px;
+}
+
+.theme-toggle-label-light {
+    display: none;
+}
+
+html:has(#theme-toggle:checked) .theme-toggle-label {
+    display: none;
+}
+
+html:has(#theme-toggle:checked) .theme-toggle-label-light {
+    display: inline;
+}
+
+@media (max-width: 980px) {
+    .theme-toggle-input {
+        position: absolute;
+    }
+}
+
+
+html:has(#theme-toggle:checked) .plan-section .section-heading h2 {
+    color: var(--ink);
 }
