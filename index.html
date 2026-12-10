@@ -8,9 +8,9 @@
         content="Discover Ziway, Ethiopia — explore Lake Ziway, local culture, traditions, and the beauty of this lakeside town.">
     <title>Discover Ziway | Discover Ziway</title>
     <link rel="stylesheet" href="style.css">
-    </head>
+</head>
 
-<body class="home-page">
+<body id="top" class="home-page">
 
     <!-- Navigation -->
     <header class="site-header">
@@ -24,10 +24,11 @@
                 <li><a href="plan.html">Plan Your Trip</a></li>
                 <li><a href="gallery.html">Gallery</a></li>
             </ul>
+            <input class="theme-toggle-input" type="checkbox" id="theme-toggle" aria-label="Toggle dark theme">
             <label class="theme-toggle" for="theme-toggle">
-                <input type="checkbox" id="theme-toggle" aria-label="Enable dark theme">
                 <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
                 <span class="theme-toggle-label">Dark</span>
+                <span class="theme-toggle-label-light">Light</span>
             </label>
         </nav>
     </header>
@@ -189,13 +190,14 @@
     <footer class="site-footer">
         <p>Discover Ziway</p>
         <p>Created by Ekram Mohamed | © 2026</p>
-    <div class="footer-links" aria-label="Footer navigation">
+        <div class="footer-links" aria-label="Footer navigation">
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
             <a href="attractions.html">Attractions</a>
             <a href="plan.html">Plan Your Trip</a>
             <a href="gallery.html">Gallery</a>
         </div>
+        <a class="back-to-top" href="#top">Back to Top &#8593;</a>
     </footer>
 
 </body>

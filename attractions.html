@@ -9,10 +9,9 @@
         name="description" />
     <title>Discover Ziway | Attractions</title>
     <link href="style.css" rel="stylesheet" />
-    <script defer src="theme.js"></script>
 </head>
 
-<body class="attractions-page">
+<body id="top" class="attractions-page">
     <!-- NAVIGATION -->
     <header class="site-header">
         <nav class="navbar">
@@ -24,11 +23,9 @@
                 <li><a href="plan.html">Plan Your Trip</a></li>
                 <li><a href="gallery.html">Gallery</a></li>
             </ul>
-            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark theme"
-                aria-pressed="false">
-                <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
-                <span class="theme-toggle-label">Dark</span>
-            </button>
+            <input class="theme-toggle-input" type="checkbox" id="theme-toggle" aria-label="Toggle dark theme"><label
+                class="theme-toggle" for="theme-toggle"><span class="theme-toggle-icon" aria-hidden="true">&#127769;</span><span
+                    class="theme-toggle-label">Dark</span><span class="theme-toggle-label-light">Light</span></label>
         </nav>
     </header>
     <main>
@@ -142,6 +139,10 @@
                         <h3>Local Agriculture</h3>
                         <p>Explore the area's agricultural activity and fresh produce grown and traded by local farmers.
                         </p>
+                        <video class="attraction-video" controls preload="metadata" playsinline aria-label="Local agriculture video">
+                            <source src="videos/castel.mp4" type="video/mp4">
+                            Your browser does not support HTML video.
+                        </video>
                     </div>
                 </article>
                 <article class="attraction-card" id="farms">
@@ -166,10 +167,14 @@
                         <h3>Haile Resort, Ziway</h3>
                         <p>A well-known resort option by Lake Ziway. Contact the property to confirm room availability,
                             facilities and current rates.</p>
+                        <video class="attraction-video" controls preload="metadata" playsinline aria-label="Haile Resort video">
+                            <source src="videos/haile.mp4" type="video/mp4">
+                            Your browser does not support HTML video.
+                        </video>
                         <p><a class="text-link" href="https://hailehotelsandresorts.com/" target="_blank"
-                                rel="noopener noreferrer">Official website ↗</a> · <a class="text-link"
-                                href="https://www.google.com/maps/search/?api=1&amp;query=Haile+Resort+Ziway+Ethiopia"
-                                target="_blank" rel="noopener noreferrer">Map ↗</a></p>
+                                rel="noopener noreferrer">Official website</a> <a class="text-link"
+                                    href="https://www.google.com/maps/search/?api=1&amp;query=Haile+Resort+Ziway+Ethiopia"
+                                    target="_blank" rel="noopener noreferrer">Map ↗</a></p>
                     </div>
                 </article>
                 <article class="attraction-card"><img src="images/bekelemola hotel.jps.jpg"
@@ -189,6 +194,11 @@
                         <h3>Bethlehem Hotel</h3>
                         <p>A hotel listed in Ziway near the lakeside area. Contact the property to confirm current room
                             options and rates.</p>
+                        <video class="attraction-video" controls preload="metadata" playsinline aria-label="Bethlehem Hotel video">
+                            <source src="videos/betlehem.mp4" type="video/mp4">
+                            Your browser does not support HTML video.
+                        </video>
+                        <p><a class="text-link" href="https://bethlehem-hotel.com/" target="_blank" rel="noopener noreferrer">Visit Official Website</a></p>
                         <p><a class="text-link"
                                 href="https://www.google.com/maps/search/?api=1&amp;query=Bethlehem+Hotel+Ziway+Ethiopia"
                                 target="_blank" rel="noopener noreferrer">Find on map ↗</a></p>
@@ -441,6 +451,7 @@
             <a href="plan.html">Plan Your Trip</a>
             <a href="gallery.html">Gallery</a>
         </div>
+        <a class="back-to-top" href="#top">Back to Top &#8593;</a>
     </footer>
 </body>
 

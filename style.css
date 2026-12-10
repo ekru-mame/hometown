@@ -1,1222 +1,5 @@
-/* ========================================
-   1. GLOBAL SETTINGS
-======================================== */
-
-:root {
-    --navy: #102D43;
-    --deep-blue: #081C2B;
-    --lake-blue: #176B87;
-    --light-blue: #EAF3F7;
-    --soft-blue: #D5E8F0;
-    --gold: #62B6CE;
-    --white: #FFFFFF;
-    --text: #526777;
-    --border: #D9E5EB;
-    --shadow: 0 10px 28px rgba(8, 28, 43, 0.10);
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    color: var(--text);
-    background: var(--white);
-    line-height: 1.7;
-}
-
-img {
-    display: block;
-    width: 100%;
-    object-fit: cover;
-}
-
-a {
-    text-decoration: none;
-}
-
-section {
-    scroll-margin-top: 90px;
-}
-
-
-/* ========================================
-   2. NAVIGATION
-======================================== */
-
-.site-header {
-    width: 100%;
-    background: #6A7B76;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
-}
-
-.navbar {
-    max-width: 1400px;
-    min-height: 78px;
-    margin: auto;
-    padding: 15px 7%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 25px;
-}
-
-.logo {
-    color: var(--white);
-    font-size: 23px;
-    font-weight: 800;
-    white-space: nowrap;
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 24px;
-    list-style: none;
-}
-
-.nav-links a {
-    color: var(--white);
-    font-size: 14px;
-    font-weight: 600;
-    transition: 0.3s ease;
-}
-
-.nav-links a:hover,
-.nav-links a.active {
-    color: #f2c5a9;
-}
-
-
-/* ========================================
-   3. HOME HERO SECTION
-======================================== */
-
-.hero {
-    min-height: 650px;
-    display: flex;
-    align-items: center;
-    padding: 90px 7%;
-    position: relative;
-
-    background:
-        linear-gradient(rgba(5, 28, 45, 0.55),
-            rgba(5, 28, 45, 0.65)),
-        url("images/home-heroo.jpg");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
-.hero-content {
-    max-width: 750px;
-    color: var(--white);
-}
-
-.hero h1 {
-    font-size: clamp(45px, 7vw, 76px);
-    line-height: 1.1;
-    margin: 12px 0;
-    font-weight: 800;
-}
-
-.hero h2 {
-    font-size: clamp(22px, 3vw, 34px);
-    color: #e5c98f;
-    margin-bottom: 20px;
-}
-
-.hero-description {
-    max-width: 620px;
-    font-size: 17px;
-    margin-bottom: 30px;
-    color: #f0f4f6;
-}
-
-.eyebrow {
-    color: var(--gold);
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-
-/* ========================================
-   4. BUTTONS
-======================================== */
-
-.hero-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.btn {
-    display: inline-block;
-    padding: 13px 25px;
-    background: var(--lake-blue);
-    color: var(--white);
-    border-radius: 5px;
-    font-weight: 700;
-    transition: 0.3s ease;
-}
-
-.btn:hover {
-    background: var(--navy);
-    transform: translateY(-3px);
-}
-
-.secondary-btn {
-    background: transparent;
-    border: 1px solid var(--white);
-}
-
-.secondary-btn:hover {
-    background: var(--white);
-    color: var(--navy);
-}
-
-.text-link {
-    display: inline-block;
-    color: var(--lake-blue);
-    font-weight: 700;
-    margin-top: 15px;
-}
-
-.text-link:hover {
-    color: var(--navy);
-}
-
-
-/* ========================================
-   5. GENERAL SECTIONS
-======================================== */
-
-.section {
-    padding: 85px 7%;
-}
-
-.section-heading {
-    max-width: 750px;
-    margin: 0 auto 45px;
-    text-align: center;
-}
-
-.section-heading h2 {
-    color: var(--navy);
-    font-size: clamp(27px, 4vw, 38px);
-    margin: 10px 0;
-}
-
-.section-heading p {
-    color: var(--text);
-}
-
-
-/* ========================================
-   6. HOME WELCOME SECTION
-======================================== */
-
-.welcome-section {
-    background: var(--white);
-}
-
-.welcome-grid,
-.lake-about-grid {
-    max-width: 1200px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 55px;
-}
-
-.welcome-image {
-    height: 380px;
-    overflow: hidden;
-    border-radius: 8px;
-}
-
-.welcome-image img {
-    width: 100%;
-    height: 100%;
-    transition: 0.5s ease;
-}
-
-.welcome-image img:hover {
-    transform: scale(1.04);
-}
-
-.welcome-text h2 {
-    color: var(--navy);
-    font-size: 35px;
-    margin: 10px 0 20px;
-}
-
-.welcome-text p {
-    margin-bottom: 15px;
-}
-
-
-/* ========================================
-   7. HOME HIGHLIGHTS
-======================================== */
-
-.highlights-section {
-    background: var(--light-blue);
-}
-
-.highlight-grid {
-    max-width: 1200px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 28px;
-}
-
-.highlight-card {
-    background: var(--white);
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: var(--shadow);
-    transition: 0.3s ease;
-}
-
-.highlight-card:hover {
-    transform: translateY(-6px);
-}
-
-.highlight-card img {
-    height: 230px;
-}
-
-.highlight-content {
-    padding: 25px;
-}
-
-.highlight-content h3 {
-    color: var(--navy);
-    font-size: 21px;
-    margin-bottom: 12px;
-}
-
-
-/* ========================================
-   8. HOME CLOSING SECTION
-======================================== */
-
-.closing-section {
-    padding: 90px 7%;
-    text-align: center;
-    color: var(--white);
-
-    background:
-        linear-gradient(rgba(8, 38, 57, 0.82),
-            rgba(8, 38, 57, 0.85)),
-        url("images/lake-ziway.jpg");
-
-    background-size: cover;
-    background-position: center;
-}
-
-.closing-content {
-    max-width: 750px;
-    margin: auto;
-}
-
-.closing-content h2 {
-    font-size: 34px;
-    margin: 12px 0;
-}
-
-.closing-content p {
-    margin-bottom: 25px;
-}
-
-
-/* ========================================
-   9. INNER PAGE BANNERS
-======================================== */
-
-.page-banner {
-    min-height: 330px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 65px 7%;
-
-    background:
-        linear-gradient(rgba(8, 38, 57, 0.68),
-            rgba(8, 38, 57, 0.75)),
-        url("images/lake-ziway.jpg");
-
-    background-size: cover;
-    background-position: center;
-}
-
-.page-banner-content {
-    max-width: 750px;
-    color: var(--white);
-}
-
-.page-banner h1 {
-    font-size: clamp(35px, 5vw, 55px);
-    margin: 10px 0;
-}
-
-.page-banner p {
-    color: var(--white);
-}
-
-
-/* ========================================
-   10. ABOUT PAGE
-======================================== */
-
-.about-content-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 55px;
-}
-
-.lake-about-section {
-    background: var(--light-blue);
-}
-
-.history-section {
-    background: var(--white);
-}
-
-.history-container {
-    max-width: 900px;
-    margin: auto;
-}
-
-.history-container>p {
-    margin-bottom: 20px;
-}
-
-.about-closing {
-    padding: 75px 7%;
-    text-align: center;
-    color: var(--white);
-
-    background:
-        linear-gradient(rgba(8, 38, 57, 0.85),
-            rgba(8, 38, 57, 0.85)),
-        url("images/lake-ziway.jpg");
-
-    background-size: cover;
-    background-position: center;
-}
-
-.about-closing h2 {
-    font-size: 32px;
-    margin-bottom: 12px;
-}
-
-.about-closing p {
-    margin-bottom: 22px;
-}
-
-
-/* ========================================
-   11. ATTRACTIONS PAGE NAVIGATION
-======================================== */
-
-.section-navigation {
-    padding: 20px 7%;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    background: var(--light-blue);
-}
-
-.section-navigation a {
-    color: var(--navy);
-    font-weight: 700;
-    padding: 9px 16px;
-    border-radius: 4px;
-    transition: 0.3s ease;
-}
-
-.section-navigation a:hover {
-    background: var(--lake-blue);
-    color: var(--white);
-}
-
-
-/* ========================================
-   12. ATTRACTIONS AND CULTURE
-======================================== */
-
-.attraction-section {
-    background: var(--white);
-}
-
-.culture-section {
-    background: var(--light-blue);
-}
-
-.food-section {
-    background: var(--white);
-}
-
-.attraction-grid {
-    max-width: 1250px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 25px;
-}
-
-.attraction-card {
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: var(--shadow);
-    transition: 0.3s ease;
-}
-
-.attraction-card:hover {
-    transform: translateY(-5px);
-}
-
-.attraction-card img {
-    height: 190px;
-}
-
-.attraction-content {
-    padding: 20px;
-}
-
-.attraction-content h3 {
-    color: var(--navy);
-    font-size: 19px;
-    margin-bottom: 10px;
-}
-
-.attraction-content p {
-    font-size: 14px;
-}
-
-
-/* ========================================
-   13. FOOD AND LIFESTYLE
-======================================== */
-
-.food-grid {
-    max-width: 1000px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-}
-
-
-/* ========================================
-   14. PLAN YOUR TRIP TOP BANNER
-======================================== */
-
-/* Remove the lake image from the top banner */
-.plan-banner {
-    background: transparent;
-    min-height: auto;
-    padding: 35px 7%;
-}
-
-.plan-banner .page-banner-content h1 {
-    color: var(--navy);
-}
-
-.plan-banner .page-banner-content p:not(.eyebrow) {
-    color: var(--text);
-}
-
-.plan-banner::before {
-    display: none;
-}
-
-
-/* ========================================
-   15. PLAN YOUR TRIP SECTION
-======================================== */
-
-/* One scenic image behind all six cards */
-.plan-section {
-    position: relative;
-
-    background:
-        linear-gradient(rgba(9, 35, 54, 0.65),
-            rgba(9, 35, 54, 0.75)),
-        url("images/ziway-town.jpg");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-
-    padding: 90px 7%;
-}
-
-/* Heading over the scenic background */
-.plan-section .section-heading h2 {
-    color: black;
-}
-
-.plan-section .section-heading p {
-    color: var(--white);
-}
-
-/* Six-card layout */
-.plan-grid {
-    max-width: 1200px;
-    margin: auto;
-
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-}
-
-/* White cards without separate image backgrounds */
-.plan-card {
-    background: rgba(255, 255, 255, 0.97);
-    color: var(--text);
-
-    padding: 30px;
-    border-radius: 8px;
-    border: 1px solid rgba(216, 179, 106, 0.5);
-
-    box-shadow: var(--shadow);
-    transition: 0.3s ease;
-}
-
-.plan-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.16);
-}
-
-.plan-card h3 {
-    color: var(--navy);
-    font-size: 21px;
-    margin-bottom: 15px;
-}
-
-.plan-card p {
-    font-size: 15px;
-    margin-bottom: 12px;
-}
-
-
-/* ========================================
-   16. PLAN MAP SECTION
-======================================== */
-
-.plan-map-section {
-    padding: 75px 7%;
-    text-align: center;
-    background: var(--light-blue);
-}
-
-.map-link {
-    display: inline-block;
-    margin-top: 20px;
-    padding: 12px 24px;
-
-    background: var(--lake-blue);
-    color: var(--white);
-
-    border-radius: 5px;
-    font-weight: 700;
-    transition: 0.3s ease;
-}
-
-.map-link:hover {
-    background: var(--navy);
-}
-
-
-/* ========================================
-   17. FOOTER
-======================================== */
-
-.site-footer {
-    background: var(--deep-blue);
-    color: var(--white);
-    text-align: center;
-    padding: 25px 7%;
-}
-
-.site-footer p {
-    font-size: 14px;
-    margin: 5px 0;
-}
-
-
-/* ========================================
-   18. TABLET RESPONSIVE DESIGN
-======================================== */
-
-@media (max-width: 1000px) {
-
-    .navbar {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    .nav-links {
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-
-    .highlight-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .attraction-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .plan-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-}
-
-
-/* ========================================
-   19. MOBILE RESPONSIVE DESIGN
-======================================== */
-
-@media (max-width: 650px) {
-
-    .navbar {
-        padding: 15px 5%;
-    }
-
-    .logo {
-        font-size: 21px;
-    }
-
-    .nav-links {
-        gap: 10px 15px;
-    }
-
-    .nav-links a {
-        font-size: 12px;
-    }
-
-    .hero {
-        min-height: 560px;
-        padding: 70px 6%;
-        background-position: center;
-    }
-
-    .hero-description {
-        font-size: 15px;
-    }
-
-    .section {
-        padding: 65px 6%;
-    }
-
-    .welcome-grid,
-    .lake-about-grid,
-    .about-content-grid {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .welcome-image {
-        height: 280px;
-    }
-
-    .welcome-text h2 {
-        font-size: 29px;
-    }
-
-    .highlight-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .attraction-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .food-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .plan-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .page-banner {
-        min-height: 260px;
-        padding: 50px 6%;
-    }
-
-    .plan-banner {
-        min-height: auto;
-        padding: 30px 6%;
-    }
-
-    .plan-section {
-        padding: 65px 6%;
-        background-attachment: scroll;
-    }
-
-    .plan-card {
-        padding: 25px;
-    }
-
-    .section-navigation {
-        gap: 8px;
-    }
-
-    .section-navigation a {
-        font-size: 13px;
-        padding: 8px 10px;
-    }
-
-    .closing-content h2 {
-        font-size: 28px;
-    }
-
-}
-
-
-/* ========================================
-   20. SMALL MOBILE SCREENS
-======================================== */
-
-@media (max-width: 380px) {
-
-    .nav-links {
-        gap: 8px 10px;
-    }
-
-    .nav-links a {
-        font-size: 11px;
-    }
-
-    .hero h1 {
-        font-size: 42px;
-    }
-
-    .hero-buttons {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-}
-
-/* ========================================
-   21. OCEAN THEME POLISH AND ACCESSIBILITY
-======================================== */
-
-:focus-visible {
-    outline: 3px solid var(--gold);
-    outline-offset: 4px;
-}
-
-.nav-links a {
-    display: inline-block;
-    padding: 8px 0;
-    border-bottom: 2px solid transparent;
-}
-
-.nav-links a:hover,
-.nav-links a.active {
-    color: var(--lake-blue);
-    border-bottom-color: var(--gold);
-}
-
-.logo span {
-    color: var(--lake-blue);
-}
-
-.eyebrow {
-    color: var(--lake-blue);
-}
-
-.hero .eyebrow,
-.page-banner .eyebrow,
-.closing-section .eyebrow,
-.about-closing .eyebrow {
-    color: #8DDAED;
-}
-
-.hero h2 {
-    color: #A7E2F0;
-}
-
-.btn {
-    background: var(--lake-blue);
-    border: 1px solid var(--lake-blue);
-}
-
-.btn:hover {
-    background: var(--deep-blue);
-    border-color: var(--deep-blue);
-}
-
-.highlight-card,
-.attraction-card,
-.plan-card,
-.contact-card {
-    border: 1px solid var(--border);
-}
-
-.highlight-card img,
-.attraction-card img {
-    transition: transform 0.45s ease;
-}
-
-.highlight-card:hover img,
-.attraction-card:hover img {
-    transform: scale(1.035);
-}
-
-.image-placeholder {
-    min-height: 190px;
-    display: grid;
-    place-items: center;
-    padding: 24px;
-    overflow: hidden;
-    position: relative;
-    isolation: isolate;
-    text-align: center;
-    color: #FFFFFF;
-    background: linear-gradient(135deg, #123B58 0%, #176B87 58%, #5CAFC4 100%);
-}
-
-.image-placeholder::before,
-.image-placeholder::after {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    width: 190px;
-    height: 190px;
-    border: 1px solid rgba(255, 255, 255, 0.22);
-    border-radius: 50%;
-}
-
-.image-placeholder::before {
-    top: -105px;
-    left: -45px;
-}
-
-.image-placeholder::after {
-    right: -75px;
-    bottom: -130px;
-    width: 260px;
-    height: 260px;
-}
-
-.image-placeholder span {
-    max-width: 230px;
-    font-size: 17px;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-}
-
-.gallery-grid {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 22px;
-}
-
-.gallery-grid figure {
-    overflow: hidden;
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    box-shadow: var(--shadow);
-}
-
-.gallery-grid img {
-    height: 220px;
-    transition: transform 0.45s ease;
-}
-
-.gallery-grid figure:hover img {
-    transform: scale(1.05);
-}
-
-.gallery-grid figcaption {
-    padding: 13px 16px;
-    color: var(--navy);
-    font-weight: 700;
-}
-
-.about-page-image,
-.lake-about-image,
-.history-image {
-    min-height: 300px;
-    overflow: hidden;
-    border-radius: 10px;
-}
-
-.about-page-image img,
-.lake-about-image img,
-.history-image img {
-    width: 100%;
-    height: 100%;
-    min-height: 300px;
-}
-
-.about-page-text h3,
-.lake-about-text h3,
-.history-text h3 {
-    color: var(--navy);
-    margin-bottom: 14px;
-    font-size: 25px;
-}
-
-.history-container {
-    display: grid;
-    grid-template-columns: 0.9fr 1.1fr;
-    align-items: center;
-    gap: 35px;
-}
-
-.history-text p,
-.about-page-text p,
-.lake-about-text p {
-    margin-bottom: 14px;
-}
-
-.contact-content {
-    max-width: 1100px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 24px;
-}
-
-.contact-card {
-    padding: 28px;
-    background: var(--white);
-    border-radius: 10px;
-    box-shadow: var(--shadow);
-}
-
-.contact-card h3 {
-    color: var(--navy);
-    margin-bottom: 12px;
-}
-
-.contact-card a,
-.useful-links a {
-    color: var(--lake-blue);
-    font-weight: 700;
-}
-
-.useful-links {
-    padding-left: 20px;
-}
-
-.useful-links li {
-    margin: 8px 0;
-}
-
-.plan-banner {
-    background: var(--light-blue);
-}
-
-.plan-banner .page-banner-content h1 {
-    color: var(--navy);
-}
-
-.plan-banner .page-banner-content p:not(.eyebrow) {
-    color: var(--text);
-}
-
-.plan-banner .eyebrow {
-    color: var(--lake-blue);
-}
-
-.plan-section {
-    background-image:
-        linear-gradient(rgba(8, 28, 43, 0.72), rgba(8, 28, 43, 0.78)),
-        url("images/ziway-town.jpg");
-}
-
-.plan-card {
-    border-color: rgba(98, 182, 206, 0.5);
-    border-radius: 10px;
-}
-
-.plan-map-section {
-    background: var(--light-blue);
-}
-
-.map-link {
-    background: var(--lake-blue);
-}
-
-.site-footer {
-    background: var(--deep-blue);
-}
-
-@media (max-width: 1000px) {
-    .gallery-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .contact-content {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 650px) {
-
-    .gallery-grid,
-    .contact-content,
-    .history-container {
-        grid-template-columns: 1fr;
-    }
-
-    .gallery-grid img {
-        height: 240px;
-    }
-
-    .about-page-image,
-    .lake-about-image,
-    .history-image {
-        min-height: 240px;
-    }
-
-    .about-page-image img,
-    .lake-about-image img,
-    .history-image img {
-        min-height: 240px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        transition-duration: 0.01ms !important;
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-    }
-}
-
-/* FOOD AND LIFESTYLE SECTION */
-
-.food-section {
-    padding-top: 80px;
-    padding-bottom: 80px;
-}
-
-.food-category {
-    margin-top: 55px;
-}
-
-.food-category-heading {
-    margin-bottom: 25px;
-}
-
-.food-category-heading h3 {
-    font-size: 26px;
-    margin-bottom: 10px;
-}
-
-.food-category-heading p {
-    line-height: 1.7;
-}
-
-.food-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 25px;
-}
-
-.food-grid .attraction-card {
-    overflow: hidden;
-    border-radius: 16px;
-    height: 100%;
-}
-
-.food-grid .attraction-card img {
-    width: 100%;
-    height: 240px;
-    display: block;
-    object-fit: cover;
-    transition: transform 0.4s ease;
-}
-
-.food-grid .attraction-card:hover img {
-    transform: scale(1.05);
-}
-
-.food-grid .attraction-content {
-    padding: 22px;
-}
-
-.food-grid .attraction-content h3 {
-    margin-bottom: 12px;
-}
-
-.food-grid .attraction-content p {
-    line-height: 1.7;
-}
-
-@media (max-width: 900px) {
-    .food-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 600px) {
-    .food-section {
-        padding-top: 50px;
-        padding-bottom: 50px;
-    }
-
-    .food-category {
-        margin-top: 40px;
-    }
-
-    .food-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .food-grid .attraction-card img {
-        height: 220px;
-    }
-}
-
-
-
 /* =====================================================
-   DISCOVER ZIWAY — MODERN DESTINATION DESIGN
+   DISCOVER ZIWAY | MODERN DESTINATION DESIGN
    Warm editorial palette, lake-inspired teal, natural textures.
 ===================================================== */
 :root {
@@ -1274,6 +57,8 @@ body {
 a {
     transition: color .2s ease, background .2s ease, transform .2s ease;
 }
+
+section { scroll-margin-top: 90px; }
 
 .site-header {
     position: sticky;
@@ -1551,6 +336,27 @@ a {
     align-items: center;
 }
 
+.welcome-grid,
+.about-content-grid,
+.lake-about-grid,
+.history-container,
+.food-grid {
+    display: grid;
+}
+
+.welcome-grid,
+.lake-about-grid,
+.about-content-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.history-container {
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+}
+
+.food-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
 .welcome-image,
 .about-page-image,
 .lake-about-image,
@@ -1647,6 +453,13 @@ a {
     width: 100%;
     height: 225px;
     object-fit: cover;
+}
+
+.attraction-card video {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
 }
 
 .attraction-content,
@@ -1775,10 +588,6 @@ a {
 
 .food-category-heading p:not(.eyebrow) {
     color: var(--muted);
-}
-
-.food-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .food-grid .attraction-card {
@@ -1971,6 +780,20 @@ html:has(#theme-toggle:checked) .plan-map-section {
     color: white;
 }
 
+.back-to-top {
+    display: inline-block;
+    margin-top: 14px;
+    color: #f0c3a6;
+    font-size: .86rem;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.back-to-top:hover {
+    color: white;
+}
+
 @media (max-width: 980px) {
     .navbar {
         width: 92%;
@@ -1994,7 +817,8 @@ html:has(#theme-toggle:checked) .plan-map-section {
     .attraction-grid,
     .plan-grid,
     .contact-content,
-    .gallery-grid {
+    .gallery-grid,
+    .food-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
@@ -2013,14 +837,17 @@ html:has(#theme-toggle:checked) .plan-map-section {
     }
 
     .hero {
-        min-height: 600px;
-        padding: 65px 6%;
+        min-height: 620px;
+        padding: 65px 6% 105px;
         background-position: 58% center;
     }
-
     .hero h1 {
-        font-size: clamp(3rem, 14vw, 4.5rem);
+        font-size: clamp(2.75rem, 13vw, 4.25rem);
+        line-height: 1.02;
+        letter-spacing: -1.5px;
+        overflow-wrap: anywhere;
     }
+    .scroll-indicator { bottom: 14px; }
 
     .hero-content {
         width: 100%;
@@ -2040,7 +867,11 @@ html:has(#theme-toggle:checked) .plan-map-section {
     .plan-grid,
     .contact-content,
     .gallery-grid,
-    .food-grid {
+    .food-grid,
+    .welcome-grid,
+    .about-content-grid,
+    .lake-about-grid,
+    .history-container {
         grid-template-columns: 1fr;
     }
 
@@ -2091,36 +922,27 @@ html:has(#theme-toggle:checked) .plan-map-section {
 .gallery-page .page-banner {
     background-image: linear-gradient(90deg, rgba(9, 39, 39, .72), rgba(9, 39, 39, .35)), url('images/lake-ziway.jpg');
 }
+/* Shared reset and media defaults */
+*,
+*::before,
+*::after { box-sizing: border-box; }
 
-/* HTML/CSS-only theme switch and dark-theme heading contrast */
-.theme-toggle {
-    position: relative;
-    cursor: pointer;
+img { display: block; max-width: 100%; }
+
+/* Accessible CSS-only theme control used in every page header */
+.theme-toggle-input {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
 }
-.theme-toggle input {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    opacity: 0;
-}
-.theme-toggle:focus-within {
-    outline: 2px solid #f2c5a9;
-    outline-offset: 3px;
-}
-.theme-toggle input:checked ~ .theme-toggle-icon {
-    font-size: 0;
-}
-.theme-toggle input:checked ~ .theme-toggle-icon::before {
-    content: "☀️";
-    font-size: .95rem;
-}
-.theme-toggle input:checked ~ .theme-toggle-label {
-    font-size: 0;
-}
-.theme-toggle input:checked ~ .theme-toggle-label::after {
-    content: "Light";
-    font-size: .82rem;
-}
+
+.theme-toggle { position: relative; }
+.theme-toggle-input:focus-visible + .theme-toggle { outline: 3px solid #f2c5a9; outline-offset: 3px; }
+.theme-toggle-label-light { display: none; }
+html:has(#theme-toggle:checked) .theme-toggle-label { display: none; }
+html:has(#theme-toggle:checked) .theme-toggle-label-light { display: inline; }
+html:has(#theme-toggle:checked) .theme-toggle-icon { font-size: 0; }
+html:has(#theme-toggle:checked) .theme-toggle-icon::before { content: "\2600 \FE0F"; font-size: .95rem; }
+
 html:has(#theme-toggle:checked) .section-heading h2,
 html:has(#theme-toggle:checked) .food-category-heading h3,
 html:has(#theme-toggle:checked) .plan-map-section .section-heading h2,
@@ -2131,9 +953,4 @@ html:has(#theme-toggle:checked) .contact-card h3,
 html:has(#theme-toggle:checked) .welcome-text h3,
 html:has(#theme-toggle:checked) .about-page-text h3,
 html:has(#theme-toggle:checked) .lake-about-text h3,
-html:has(#theme-toggle:checked) .history-text h3 {
-    color: #f4f7f5;
-}
-html:has(#theme-toggle:checked) .plan-map-section {
-    background-color: #111c1a;
-}
+html:has(#theme-toggle:checked) .history-text h3 { color: var(--ink); }
