@@ -15,9 +15,8 @@
     <header class="site-header">
         <nav class="navbar" aria-label="Primary navigation">
             <a class="logo" href="index.html">Discover <span>Ziway</span></a>
-            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation">
-                <span aria-hidden="true">☰</span>
-            </button>
+            <input class="menu-toggle-input" type="checkbox" id="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-controls="site-navigation">
+            <label class="menu-toggle" for="mobile-menu-toggle"><span aria-hidden="true">☰</span></label>
             <ul class="nav-links" id="site-navigation">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About &amp; History</a></li>
@@ -175,7 +174,6 @@
         </nav>
         <a class="back-to-top" href="#top">Back to Top &#8593;</a>
     </footer>
-    <script src="navigation.js" defer></script>
 </body>
 
 </html>
