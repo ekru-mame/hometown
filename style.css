@@ -922,6 +922,181 @@ html:has(#theme-toggle:checked) .plan-map-section {
 .gallery-page .page-banner {
     background-image: linear-gradient(90deg, rgba(9, 39, 39, .72), rgba(9, 39, 39, .35)), url('images/lake-ziway.jpg');
 }
+
+/* Keep the shared layout comfortable on narrow phones and small tablets. */
+html,
+body {
+    max-width: 100%;
+}
+
+body {
+    overflow-x: clip;
+}
+
+main,
+section,
+article,
+figure,
+.navbar,
+.nav-links,
+.footer-links {
+    min-width: 0;
+}
+
+video {
+    max-width: 100%;
+}
+
+@media (max-width: 980px) {
+    .navbar {
+        width: min(100% - 32px, 760px);
+        gap: 8px;
+    }
+
+    .nav-links {
+        width: 100%;
+        margin: 0;
+        justify-content: center;
+        gap: 4px 16px;
+    }
+
+    .nav-links a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 42px;
+        padding: 8px 2px;
+    }
+
+}
+
+@media (max-width: 620px) {
+    .navbar {
+        width: calc(100% - 28px);
+        padding: 12px 0;
+        gap: 4px;
+    }
+
+    .logo {
+        font-size: 1.4rem;
+    }
+
+    .nav-links {
+        column-gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: .82rem;
+        min-height: 40px;
+    }
+
+    .theme-toggle {
+        min-height: 40px;
+        padding: 7px 14px;
+    }
+
+    .hero {
+        min-height: max(500px, min(680px, calc(100vh - 130px)));
+        padding: 54px 6% 94px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.35rem, 11.5vw, 4.25rem);
+        overflow-wrap: normal;
+    }
+
+    .hero-description,
+    .hero-content > p:not(.eyebrow) {
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn,
+    .trip-cta .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .section {
+        padding: 52px 5%;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2,
+    .closing-content h2,
+    .about-closing-content h2,
+    .trip-cta h2 {
+        font-size: clamp(1.8rem, 8vw, 2.5rem);
+        overflow-wrap: anywhere;
+    }
+
+    .welcome-text,
+    .about-page-text,
+    .lake-about-text,
+    .history-text,
+    .plan-card {
+        padding: 22px;
+    }
+
+    .section-navigation {
+        padding: 10px 5%;
+        scrollbar-width: thin;
+    }
+
+    .section-navigation a {
+        min-height: 40px;
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .closing-section,
+    .about-closing,
+    .trip-cta {
+        padding: 54px 5%;
+    }
+
+    .site-footer {
+        padding: 30px 5%;
+    }
+
+    .footer-links {
+        gap: 8px 16px;
+    }
+}
+
+@media (max-width: 360px) {
+    .navbar {
+        width: calc(100% - 24px);
+    }
+
+    .nav-links {
+        column-gap: 7px;
+    }
+
+    .nav-links a {
+        font-size: .78rem;
+    }
+
+    .hero {
+        padding-right: 5%;
+        padding-left: 5%;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.2rem, 11vw, 2.75rem);
+        letter-spacing: -1px;
+    }
+
+    .attraction-content,
+    .highlight-content {
+        padding: 20px;
+    }
+}
 /* Shared reset and media defaults */
 *,
 *::before,
