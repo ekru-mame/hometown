@@ -16,7 +16,11 @@
         <nav class="navbar" aria-label="Primary navigation">
             <a href="index.html" class="logo">Discover <span>Ziway</span></a>
 
-            <ul class="nav-links">
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation">
+                <span aria-hidden="true">☰</span>
+            </button>
+
+            <ul class="nav-links" id="site-navigation">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About & History</a></li>
                 <li><a href="attractions.html">Attractions</a></li>
@@ -165,6 +169,7 @@
         <a class="back-to-top" href="#top">Back to Top &#8593;</a>
     </footer>
 
+    <script src="navigation.js" defer></script>
 </body>
 
 </html>
