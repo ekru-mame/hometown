@@ -482,7 +482,9 @@ section { scroll-margin-top: 90px; }
     width: 100%;
     aspect-ratio: 16 / 9;
     overflow: hidden;
-    background: #071a2e;
+    background:
+        radial-gradient(ellipse at 50% 42%, rgba(49, 126, 153, .32), transparent 58%),
+        linear-gradient(135deg, #0a213a, #071a2e 72%);
 }
 
 .attraction-video-frame video {
@@ -510,7 +512,7 @@ section { scroll-margin-top: 90px; }
 }
 
 .hotel-video-section {
-    background: linear-gradient(180deg, var(--surface-alt-2), var(--paper) 82%);
+    background: linear-gradient(180deg, rgba(30, 112, 145, .12), var(--paper) 84%);
     scroll-margin-top: 170px;
 }
 
