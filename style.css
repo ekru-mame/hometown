@@ -477,19 +477,30 @@ section { scroll-margin-top: 90px; }
     object-fit: cover;
 }
 
-.attraction-card video {
+.attraction-video-frame {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #0b2022;
+    border-bottom: 1px solid rgba(23, 43, 43, .16);
+}
+
+.attraction-video-frame video {
     display: block;
     width: 100%;
-    max-width: 100%;
-    aspect-ratio: 16 / 9;
-    height: auto;
-    background: #102426;
+    height: 100%;
     object-fit: contain;
 }
 
-.attraction-card .resort-video {
-    aspect-ratio: 2 / 1;
-    background: #0b2022;
+.tourism-video-card {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(230px, .65fr);
+    align-items: center;
+}
+
+.tourism-video-card .attraction-content {
+    padding: clamp(24px, 4vw, 48px);
 }
 
 .attraction-content,
@@ -1055,6 +1066,10 @@ html:has(#theme-toggle:checked) .plan-map-section {
     .highlight-card img,
     .gallery-grid img {
         height: 225px;
+    }
+
+    .tourism-video-card {
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .closing-section,
