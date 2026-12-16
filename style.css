@@ -482,8 +482,7 @@ section { scroll-margin-top: 90px; }
     width: 100%;
     aspect-ratio: 16 / 9;
     overflow: hidden;
-    background: #0b2022;
-    border-bottom: 1px solid rgba(23, 43, 43, .16);
+    background: #071a2e;
 }
 
 .attraction-video-frame video {
@@ -498,10 +497,117 @@ section { scroll-margin-top: 90px; }
     display: grid;
     grid-template-columns: minmax(0, 1.35fr) minmax(230px, .65fr);
     align-items: center;
+    overflow: hidden;
+    border: 0;
+    border-radius: 24px;
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+    scroll-margin-top: 170px;
 }
 
 .tourism-video-card .attraction-content {
     padding: clamp(24px, 4vw, 48px);
+}
+
+.hotel-video-section {
+    background: linear-gradient(180deg, var(--surface-alt-2), var(--paper) 82%);
+    scroll-margin-top: 170px;
+}
+
+.hotel-video-stack {
+    display: grid;
+    gap: clamp(24px, 4vw, 40px);
+    width: min(1120px, 100%);
+    margin: 0 auto;
+}
+
+.hotel-video-story {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(300px, .75fr);
+    align-items: center;
+    overflow: hidden;
+    border-radius: 24px;
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+}
+
+.hotel-video-story:nth-child(even) {
+    grid-template-columns: minmax(300px, .75fr) minmax(0, 1.25fr);
+}
+
+.hotel-video-story:nth-child(even) .hotel-video-frame {
+    order: 2;
+}
+
+.hotel-video-frame {
+    min-width: 0;
+}
+
+.hotel-video-copy {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    justify-content: center;
+    padding: clamp(24px, 4vw, 54px);
+}
+
+.hotel-video-copy .hotel-video-eyebrow {
+    margin: 0 0 12px;
+    color: var(--teal);
+}
+
+.hotel-video-copy h3 {
+    margin: 0 0 14px;
+    color: var(--ink);
+    font-family: Georgia, serif;
+    font-size: clamp(1.7rem, 2.6vw, 2.35rem);
+    font-weight: 600;
+    line-height: 1.15;
+}
+
+.hotel-video-copy p:not(.eyebrow) {
+    margin: 0 0 14px;
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.hotel-video-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+}
+
+.hotel-video-copy .hotel-video-links {
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.hotel-directory-heading {
+    margin: 64px auto 28px;
+}
+
+.hotel-directory-heading h3 {
+    margin: 8px 0 0;
+    color: var(--ink);
+    font-family: Georgia, serif;
+    font-size: clamp(1.6rem, 3vw, 2.1rem);
+    font-weight: 600;
+}
+
+.hotel-directory-grid {
+    width: min(1120px, 100%);
+    margin: 0 auto;
+}
+
+@media (max-width: 820px) {
+    .hotel-video-story,
+    .hotel-video-story:nth-child(even) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hotel-video-story:nth-child(even) .hotel-video-frame {
+        order: 0;
+    }
 }
 
 .attraction-content,
@@ -1079,6 +1185,11 @@ html:has(#theme-toggle:checked) .plan-map-section {
 
     .tourism-video-card {
         grid-template-columns: minmax(0, 1fr);
+    }
+
+    .tourism-video-card,
+    .hotel-video-section {
+        scroll-margin-top: 100px;
     }
 
     .closing-section,
